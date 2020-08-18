@@ -29,12 +29,13 @@ Conversion from any format to any format using doing graph search on multiple pa
 Yes! In fact, the plan is to use pandoc json ast representation to support most of the document formats out there. But pandoc json is not complete. This is where we can use AST composition idea to easily extend pandoc. Pandoc already has an extension API called [filters](https://pandoc.org/filters.html). We could integrate this API to use Lark. We could write custom parsers to convert specific formats. This is where we could do some graph search.
 
 
+
+
 Some resources on pandoc:
 
 * Pandoc manual https://pandoc.org/MANUAL.html 
 * Pandoc architecture https://pandoc.org/using-the-pandoc-api.html#pandocs-architecture
 * Pandoc AST definition - https://hackage.haskell.org/package/pandoc-types-1.21/docs/Text-Pandoc-Definition.html
-
 
 
 # Project roadmap
