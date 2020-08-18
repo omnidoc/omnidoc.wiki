@@ -6,7 +6,7 @@
 * Docbook: https://docbook.org/
 * Recommonmark: https://github.com/readthedocs/recommonmark
 
-In some sense, pandoc and sphinx are not different. See this: https://speakerdeck.com/stephenfin/who-needs-pandoc-when-you-have-sphinx for more details. These slides gave the main idea for this project.
+In some sense, pandoc and sphinx are not different. See [this slide deck](https://speakerdeck.com/stephenfin/who-needs-pandoc-when-you-have-sphinx) for more details. These slides gave the main idea for this project.
 
 # Questions
 
