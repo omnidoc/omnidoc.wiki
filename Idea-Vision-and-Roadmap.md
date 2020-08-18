@@ -28,8 +28,7 @@ Conversion from any format to any format using doing graph search on multiple pa
 
 Yes! In fact, the plan is to use pandoc json ast representation to support most of the document formats out there. But pandoc json is not complete. This is where we can use AST composition idea to easily extend pandoc. Pandoc already has an extension API called [filters](https://pandoc.org/filters.html). We could integrate this API to use Lark. We could write custom parsers to convert specific formats. This is where we could do some graph search.
 
-
-
+![graph idea](https://user-images.githubusercontent.com/9305875/90502883-33343b00-e16c-11ea-97cc-9340a97f1be0.png)
 
 Some resources on pandoc:
 
