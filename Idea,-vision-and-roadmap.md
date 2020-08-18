@@ -1,4 +1,4 @@
-# References
+# Resources
 
 * Pandoc: https://pandoc.org/
 * Sphinx: https://www.sphinx-doc.org/en/master/
