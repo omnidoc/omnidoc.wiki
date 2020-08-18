@@ -6,3 +6,9 @@ Ideally, there'll be 3 components:
 3. Tree -> docutils - a very simple function too
 
 Tree and Transformer are from [lark package](lark-parser.readthedocs.io).
+
+# Resources:
+
+* [Sphinx node api](http://code.nabla.net/doc/docutils/api/docutils/docutils.nodes.html)
+* [recommonmark parser](https://github.com/readthedocs/recommonmark/blob/master/recommonmark/parser.py)
+* [commonmark.py](https://commonmarkpy.readthedocs.io/en/latest/)
