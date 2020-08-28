@@ -1,3 +1,5 @@
+We're kinda writing a modern type setting system. Latex is awesome but it's place was one that of books. Modern type setting is websites, pdfs, epubs, kindles etc. People could be using our system to write books in whatever the format they want!
+
 # Resources
 
 * Pandoc: https://pandoc.org/
