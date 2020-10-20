@@ -5,6 +5,8 @@ Ideally, there'll be 3 components:
 2. Tree -> Tree - a lark Transformer with most of the logic
 3. Tree -> docutils - a very simple function too
 
+Tree and Transformer are from [lark package](https://lark-parser.readthedocs.io/en/latest/).
+
 ## MarkdownTransformer
 It is inherited from `lark.Tranformer`.<br/>
 `lark.Transformer` has `transform` function which calls the rules of the matching in the tree and transforms.<br/>
@@ -21,7 +23,10 @@ The output of `InheritedTransformer().transform(tree)` is `Tree('ab', [Tree('cde
 The `transform` function of `lark.Transformer` has only two outputs `data` and `children`. Modify the `transform` function to return extra outputs by using the `transform` of the parent `lark.Transformer`.
 
 
-Tree and Transformer are from [lark package](lark-parser.readthedocs.io).
+## TODO
+Write test cases to verify the output. <br/>
+Add support for html output format. <br/>
+Parse the extended markdown syntax. (Table, Footnote, Definition List etc;)
 
 # Resources:
 
